@@ -1,0 +1,22 @@
+               KASIRKU UMKM               
+    Alamat toko dapat diatur kemudian     
+==========================================
+No   : TRX20261208173756
+Tgl  : 2026-12-08 17:37:56
+Kasir: Administrator
+------------------------------------------
+Kopi Sachet
+  1 x Rp 2.500                    Rp 2.500
+Air Mineral 600ml
+  1 x Rp 4.000                    Rp 4.000
+Sabun Mandi
+  1 x Rp 5.000                    Rp 5.000
+------------------------------------------
+Subtotal                         Rp 11.500
+Diskon                              Rp 500
+TOTAL                            Rp 11.000
+Bayar                            Rp 15.000
+Kembalian                         Rp 4.000
+==========================================
+      Terima kasih telah berbelanja!      
+Barang yang sudah dibeli tidak dapat dikembalikan.
